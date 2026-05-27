@@ -1,0 +1,16 @@
+SCORE: 7.5/10
+
+TOP 3 FIXES:
+1. **Replace "clinical" with a falsifiable number.** Hero.tsx line 35 says "Clinical 660nm + 850nm LEDs" — but this audience already owns a $400 mask and knows the spec war is irradiance (mW/cm²). Swap "Clinical" for the actual irradiance figure (e.g. "100 mW/cm² of 660nm + 850nm at face distance"). Do not invent a number — pull it from the BOM/spec sheet. Same fix on line 102 caption: "clinical irradiance" → "[X] mW/cm²". Passes Dry's falsify test; currently fails.
+
+2. **Tighten the "first" claim into something only you can sign.** Lines 26–32 read "The first clinical red light dose in your 5-minute routine." "First" is unfalsifiable puff and the headline could plausibly be signed by a Joovv mounting bracket. Rewrite to a verb the competitor cannot sign: "Red light therapy that runs while you brush your teeth." (or "...while you do your skincare.") — visualizable, unique, no "first" handwave needed.
+
+3. **Fix the LogoStrip — it borrows authority without earning it.** LogoStrip.tsx renders Vogue/Harper's/goop/Allure under "For readers of" — the framing is technically not an endorsement claim, but in a pre-launch context with no real social proof on the page, it reads as "As seen in" by default. Two options under 5 min: (a) Delete the names; replace with one concrete proof element — founder credential, dermatologist collaborator (if real), or FDA registration status. (b) Keep the audience framing but kill the magazine names and replace with the existing single line "Built for the 32–48 reader who owns the mask, knows the science, and can't get to the chair" as a standalone band. Right now this section is the weakest believability link on an otherwise specific page.
+
+GREEN FLAGS:
+- **Audience line is Dry-grade**: "For women 32–48 who own a $400 LED mask they haven't worn in a week." Smallest viable audience, identity alignment, and a sunk-cost trigger all in one sentence. Rare quality.
+- **Differentiation earns its keep**: "Brush, wash, moisturize. The dose runs anyway." + ProductDemo caption "Same dose · Zero extra minutes" — competitors (Joovv panels, Omnilux masks, Solawave wands) literally cannot sign this. Tension framework (own the mask → skip the sessions → mirror absorbs the friction) is executed cleanly.
+- **Naming Omnilux and Joovv directly** — correct call for a sophisticated buyer who already knows the wavelength science. Borrows their credibility on the spec without ceding the category.
+- **CTA is benefit-named, not labeled**: "Reserve with $50" beats "Sign up." Refundable + 100-unit batch + ship date are all on the fold — risk reversal handled in one line.
+- **Reserve modal does serious psychological work**: sunk-cost step ("Which mask do you own?") → loss-aversion step (skipped sessions × 52 = annual leak, cost-per-used-session math) → deposit step with credit applied. This is the most Hormozi-correct piece of the experience and the falsifiability test (10 deposits in 48h) will get a fair shot because of it.
+- **Pricing is upfront on the fold** — $1,200 visible, no dark-pattern reveal. Matches the audience's sophistication.

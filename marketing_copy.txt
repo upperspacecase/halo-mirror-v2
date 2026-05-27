@@ -1,0 +1,17 @@
+HOOK: A vanity mirror that delivers a clinical 660nm/850nm dose while you do your skincare.
+
+SUBHEADLINE: For women 32-48 who own a $400 LED mask they haven't worn in a week.
+
+VALUE_PROP:
+Same 5 minutes you already spend at the mirror. No new time.
+660nm + 850nm clinical-grade LEDs — the wavelengths Omnilux and Joovv use.
+Brush, wash, moisturize, apply makeup. The dose runs anyway.
+
+CTA: Reserve with $50 deposit
+
+SECONDARY_CTA: Email me at launch
+
+OBJECTIONS:
+- "Is the dose actually clinical, or red-tinted bathroom lighting?" → 660nm + 850nm clinical-grade LEDs in the frame — the same medical wavelengths Omnilux and Joovv panels use.
+- "I already own an Omnilux. Why this?" → Keep the mask for slow Saturdays. This is for the 4 mornings a week you skip it.
+- "$1,200 is a lot for a mirror." → Roughly the cost of two Omnilux masks — except this one doesn't sit in a drawer.

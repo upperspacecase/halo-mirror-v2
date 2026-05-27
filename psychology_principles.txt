@@ -1,0 +1,11 @@
+PRINCIPLE 1: Aha! Moment
+  Why it fits: The entire wedge is "red light DURING skincare, not INSTEAD of it" — if a sophisticated mask-owner doesn't get that distinction in the first 5 seconds, no $50 deposit follows, no matter how good the spec sheet.
+  How to apply: Above the fold, run a silent 4-second split-screen loop — left: woman seated in a chair wearing a CurrentBody mask, eyes closed, phone in hand; right: same woman doing her actual serum routine at the lit mirror — with a single overlaid line "Same dose. Zero extra minutes." No copy above it, no nav distracting from it.
+
+PRINCIPLE 2: Loss Aversion
+  Why it fits: This audience already feels the daily sting of skipping — they're losing sessions they paid for and aging they could be reversing. Naming that ongoing loss in concrete numbers beats any "gain" framing because losses loom roughly 2x larger.
+  How to apply: Insert a one-field interactive line right before the deposit CTA — "How many sessions did you skip last week? [ 0 1 2 3 4 5 6 7 ]" — and on click render "That's [N × 52] skipped doses a year. Your mask cost ~$0.38 per used session. Stop the leak →" The deposit button sits directly underneath that computed number.
+
+PRINCIPLE 3: Sunk Cost Effect
+  Why it fits: Every person in the target segment is carrying an underused $400-600 mask and the cognitive dissonance that comes with it; reframing the mask as "step 1 of a system you haven't finished" converts guilt-asset into deposit justification rather than a reason to be skeptical of another LED purchase.
+  How to apply: Make the first question in the deposit flow "Which LED device do you already own? [Omnilux Contour / CurrentBody Series 2 / Dr. Dennis Gross / Other]" and on answer show "Your [device] is the treatment. The mirror is the delivery system that gets you to actually use it. Apply $[150-200] mask-owner credit to your deposit →" — the credit is the bridge, not a discount.

@@ -1,0 +1,134 @@
+{
+  "app_name": "halo_mirror_v2",
+  "summary": "A vanity mirror with clinical-grade 660nm/850nm LEDs built into the frame so you get a therapeutic red-light dose during your existing 5-minute morning skincare routine.",
+  "tech_stack": "Next.js + TypeScript + Tailwind",
+  "trend": {
+    "name": "red light therapy",
+    "duration_evidence": "Sustained growth since ~2019; Joovv founded 2015, expanding annual coverage from Goop, Men's Health, and longevity podcasts since 2020.",
+    "carriers": [
+      "Andrew Huberman",
+      "Ben Greenfield",
+      "Dave Asprey",
+      "Dr. Mercola"
+    ],
+    "commercial_brands": [
+      "Joovv",
+      "Mito Red Light",
+      "BON CHARGE",
+      "PlatinumLED",
+      "Kineon"
+    ],
+    "decade_thesis": "Photobiomodulation has growing peer-reviewed support (mitochondrial function, skin, recovery); device economics keep improving and the wellness/longevity stack persists across platforms."
+  },
+  "stage_2": {
+    "customer": "Women 32-48 in HCOL metros who already own a CurrentBody or Omnilux LED mask but skip sessions 4+ days a week because the 'sit-and-wear' friction is too high in a packed morning",
+    "where": "reddit.com/r/redlighttherapy, reddit.com/r/SkincareAddiction, reddit.com/r/Biohackers, Huberman Lab newsletter readers, Levels Health community, Bryan Johnson Blueprint subscribers, Whoop forum",
+    "pays_for": "Joovv panels ($600-3000), CurrentBody Skin LED Mask (~$395), Omnilux Contour (~$395), Solawave wand (~$169), HigherDOSE Red Light Face Mask, premium ceramide skincare (Skinfix, La Roche-Posay, Dr. Jart+)"
+  },
+  "stage_3": {
+    "real_posts": [
+      "https://www.reddit.com/r/redlighttherapy/",
+      "https://www.reddit.com/r/SkincareAddiction/"
+    ],
+    "urgent": "Late-spring/early-summer 2026 is wedding-and-vacation season -- wellness-conscious women are stacking skin protocols 4-8 weeks before skin-on-display months, and adherence drops to near-zero for masks during the rushed pre-event mornings when they need photons most",
+    "valuable": "A standard 15-min daily panel/mask session consumes ~91 hours/year of dedicated calendar time; folding that dose into the already-happening morning mirror routine reclaims the hours entirely (~$4,500/yr at a $50/hr opportunity cost) while delivering an equivalent photon dose"
+  },
+  "stage_4": {
+    "software": [
+      "Joovv panels + companion app -- insufficient because the panel still demands a dedicated session in front of a medical-looking wall fixture that does not blend into a primary bathroom",
+      "CurrentBody / Omnilux LED face masks -- insufficient because the mask occludes vision and prevents skincare/makeup/toothbrushing, so users skip sessions on the very mornings they most want the boost",
+      "Solawave / HigherDOSE handheld wands -- insufficient because manual application adds time on top of skincare instead of replacing it, and irradiance is low"
+    ],
+    "workarounds": [
+      "Dermatologist or medspa in-office LED facials (~$75-200/session, monthly at best)",
+      "Skipping red-light entirely and stacking topical ceramides, retinoids, and peptides",
+      "Owning a Joovv but using it ~2x/week instead of daily because the ritual loses to morning chaos"
+    ],
+    "graveyard": "Hollywood-style daylight vanity mirrors (Simplehuman Sensor Mirror, Vanity Planet) use cosmetic white-light LEDs at non-therapeutic wavelengths; Lululemon's Mirror smart-fitness mirror was acquired 2020, written down heavily, and operations wound down by 2023 -- a cautionary tale that the smart-mirror form-factor fails when the use case is forced rather than piggybacked on an existing daily habit"
+  },
+  "stage_5": {
+    "chosen_approach": "The first red-light therapy mirror that delivers a clinical 660nm + 850nm dose during your existing morning skincare routine -- breaks the rule that red light therapy requires a dedicated 10-minute session in front of a medical-looking panel.",
+    "killed_approaches": [
+      "Wearable red-light garment / wrap -- already occupied by Kineon, JOOVV Go, and Lumebox; merely makes the panel portable instead of removing the dedicated-session ritual",
+      "Red-light ambient ceiling bulb -- irradiance falls off too steeply with distance to deliver therapeutic dose at room scale, and BON CHARGE / Helight already own the non-therapeutic 'red bulb for sleep' niche"
+    ]
+  },
+  "stage_6": {
+    "hypothesis": "We believe women 32-48 who already own a CurrentBody or Omnilux LED mask but skip sessions 4+ days a week will buy a red-light therapy vanity mirror because it breaks the rule that RLT requires a dedicated session, better than Joovv panels, LED face masks, and Solawave wands. We'll know we're right if 10 people place a $50 refundable deposit toward a $1,200 unit within 48 hours of one targeted launch post in r/redlighttherapy.",
+    "test_signal": "10 refundable $50 deposits toward a $1,200 unit within 48h of one launch post",
+    "test_deadline": "2026-06-02"
+  },
+  "_blue_ocean": {
+    "incumbent_category": "At-home red-light therapy panels, masks, and wands marketed as dedicated wellness devices",
+    "top_players": [
+      "Joovv -- full-body wall-mounted panels for serious biohackers",
+      "Mito Red Light -- mid-priced panels positioned as Joovv's value alternative",
+      "CurrentBody -- LED face/neck masks aimed at skincare-routine women",
+      "Omnilux -- clinical-heritage LED masks priced as premium skincare",
+      "Kineon -- knee/joint-targeted wraps for athletic recovery"
+    ],
+    "shared_rule": "Every red-light product is a discrete medical-looking device you sit in front of or strap on for a dedicated 10-20 minute session",
+    "errc": {
+      "eliminate": [
+        "the dedicated 'RLT session' as a separate calendar item",
+        "the medical/clinical aesthetic that gets hidden in a closet"
+      ],
+      "reduce": [
+        "upfront cost vs full-body panels",
+        "physical and visual footprint in the home"
+      ],
+      "raise": [
+        "session adherence (from ~3x/week to ~7x/week because it disappears into an existing habit)",
+        "design quality so the object earns its place in a primary bathroom"
+      ],
+      "create": [
+        "the mirror-as-RLT-device category that piggybacks on an already-daily ritual"
+      ]
+    },
+    "human_version": "A hardware brand designs and manufactures a vanity mirror with 660nm + 850nm LEDs embedded around the frame at clinical irradiance, sold DTC at ~$1,200 with timer/dose controls and bathroom-grade build quality",
+    "ai_version": "An AI-personalized mirror that analyzes daily selfies of skin condition and modulates wavelength/dose per user, with computer-vision zone-mapping to target acne, hyperpigmentation, or wrinkle regions with differentiated irradiance in real-time",
+    "chosen_version": "human",
+    "version_reason": "The wedge is hardware integration into an existing object -- clinical-grade LEDs at correct irradiance are the moat, and AI personalization is a v2 feature that does not unlock the initial behavior change"
+  },
+  "_runners_up": [
+    {
+      "trend": "skin barrier",
+      "summary": "The first at-home skin-barrier tracker app that uses daily selfies plus a 60-second symptom log to tell you when to skip actives -- breaks the rule that barrier repair means buying more topical products."
+    },
+    {
+      "trend": "peptides",
+      "summary": "The first muscle-preservation peptide stack for GLP-1 graduates coming off Wegovy/Zepbound -- breaks the rule that peptide therapy means continuous weight loss."
+    }
+  ],
+  "_validate_raw_head": "{\n  \"survivors\": [\n    {\n      \"term\": \"peptides\",\n      \"duration_evidence\": \"Search interest in peptides (research peptides + GLP-1s) has been climbing steadily since ~2022 with the rise of Ozempic/Wegovy and longevity podcasts; multi-year coverage in NYT, Bloomberg, and longevity press.\",\n      \"carriers\": [\"Peter Attia\", \"Andrew Huberman\", \"Dr. Mark Hyman\", \"Gary Brecka\"],\n      \"commercial_brands\": [\"Novo Nordisk (Wegovy/Ozempic)\", \"Eli Lilly (Mounjaro/Zepbound)\", \"Hims & Hers\", \"Ro\", \"Tailor Made Compounding\"],\n      \"decade_thesis\": \"Peptide therapeutics (GLP-1s, longevity peptides, metabolic peptides) are now a multi-billion-dollar pharma category with sustained R&D pipelines; the underlying biology persists even if specific compounds rotate.\"\n    },\n    {\n      \"term\": \"skin barrier\",\n      \"duration_evidence\": \"Sustained growth since ~2019 when 'skin barrier repair' overtook 'acid exfoliation' in dermatology-influencer discourse; covered yearly by Allure, Byrdie, and dermatology journals.\",\n      \"carriers\": [\"Hyram Yarbro\", \"Dr. Shereene Idriss\", \"Dr. Dray (Andrea Suarez)\", \"Charlotte Palermino\"],\n      \"commercial_brands\": [\"CeraVe\", \"La Roche-Posay\", \"Skinfix\", \"Krave Beauty\", \"Dr. Jart+\"],\n      \"decade_thesis\": \"Skin barrier science is rooted in dermatology fundamentals (ceramides, lipid bilayers); it has displaced harsh-actives discourse and aligns with the long-term 'gentle skincare' arc \u2014 a decade-durable shift in consumer mental model.\"\n    },\n    {\n      \"",
+  "_killed_at_validation": [
+    {
+      "term": "quiet luxury",
+      "failed_filter": "decade",
+      "reason": "Trend ignited mid-2023 around Succession's final season and the Gwyneth Paltrow trial; fashion aesthetic cycles historically rotate every 3\u20135 years and 'quiet luxury' is already being declared over in 2025 fashion press. Unlikely to be the dominant aesthetic frame in 2036."
+    },
+    {
+      "term": "third place",
+      "failed_filter": "money",
+      "reason": "'Third place' is a sociological concept (Ray Oldenburg, 1989) experiencing a discourse revival, but there is no clear consumer-brand category taking direct dollars for 'third place' products. Coworking and members' clubs (Soho House, Industrious) are adjacent but sell different value props."
+    },
+    {
+      "term": "walking pad",
+      "failed_filter": "carrier",
+      "reason": "Growth is driven by anonymous TikTok/Reels creators and influencer aesthetic rather than named experts or sustained editorial carriers. Cannot identify two specific named people driving the narrative \u2014 the trend is platform-borne not thought-leader-borne, which also weakens decade durability."
+    },
+    {
+      "term": "blue light",
+      "failed_filter": "decade",
+      "reason": "American Academy of Ophthalmology has formally stated blue-light-blocking lenses do not reduce eye strain (2017, reaffirmed 2023); consumer interest persists but the scientific narrative is eroding and the category looks fad-shaped over a decade horizon."
+    },
+    {
+      "term": "slow living",
+      "failed_filter": "money",
+      "reason": "Slow living is a lifestyle/aesthetic concept with content creators (Erin Loechner, Cait Flanders) but no clear commercial brand category taking customer dollars under the 'slow living' banner. Adjacent categories (homewares, journaling, slow food) exist but are not branded around this term."
+    }
+  ],
+  "_total_evaluated": 20,
+  "_total_killed": 5,
+  "_kill_report": "# Trend Builder kills -- 2026-05-26 23:27\n\nValidated 20 candidates. 15 survived, 5 killed.\n\n## Killed at validation\n\n- **quiet luxury** -- decade: Trend ignited mid-2023 around Succession's final season and the Gwyneth Paltrow trial; fashion aesthetic cycles historically rotate every 3\u20135 years and 'quiet luxury' is already being declared over in 2025 fashion press. Unlikely to be the dominant aesthetic frame in 2036.\n- **third place** -- money: 'Third place' is a sociological concept (Ray Oldenburg, 1989) experiencing a discourse revival, but there is no clear consumer-brand category taking direct dollars for 'third place' products. Coworking and members' clubs (Soho House, Industrious) are adjacent but sell different value props.\n- **walking pad** -- carrier: Growth is driven by anonymous TikTok/Reels creators and influencer aesthetic rather than named experts or sustained editorial carriers. Cannot identify two specific named people driving the narrative \u2014 the trend is platform-borne not thought-leader-borne, which also weakens decade durability.\n- **blue light** -- decade: American Academy of Ophthalmology has formally stated blue-light-blocking lenses do not reduce eye strain (2017, reaffirmed 2023); consumer interest persists but the scientific narrative is eroding and the category looks fad-shaped over a decade horizon.\n- **slow living** -- money: Slow living is a lifestyle/aesthetic concept with content creators (Erin Loechner, Cait Flanders) but no clear commercial brand category taking customer dollars under the 'slow living' banner. Adjacent categories (homewares, journaling, slow food) exist but are not branded around this term."
+}
